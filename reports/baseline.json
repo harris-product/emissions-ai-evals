@@ -1,0 +1,1063 @@
+{
+  "model": "baseline",
+  "harness_version": "0.1.0",
+  "factor_table": "eval-2026.1",
+  "run_at": "2026-12-14T21:54:10Z",
+  "suites": {
+    "classify": {
+      "description": "Scope 1/2/3 and Scope 3 category for an activity description",
+      "summary": {
+        "cases": 40,
+        "accuracy": 0.75,
+        "scope_accuracy": 0.875,
+        "scope3_category_accuracy": 0.731
+      },
+      "cases": [
+        {
+          "id": "cls-001",
+          "answer": {
+            "scope": 1,
+            "category": null
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-002",
+          "answer": {
+            "scope": 1,
+            "category": null
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-003",
+          "answer": {
+            "scope": 1,
+            "category": null
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-004",
+          "answer": {
+            "scope": 1,
+            "category": null
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-005",
+          "answer": {
+            "scope": 3,
+            "category": 8
+          },
+          "error": null,
+          "pass": false,
+          "scope_ok": false,
+          "category_ok": false
+        },
+        {
+          "id": "cls-006",
+          "answer": {
+            "scope": 1,
+            "category": null
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-007",
+          "answer": {
+            "scope": 1,
+            "category": null
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-008",
+          "answer": {
+            "scope": 2,
+            "category": null
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-009",
+          "answer": {
+            "scope": 2,
+            "category": null
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-010",
+          "answer": {
+            "scope": 2,
+            "category": null
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-011",
+          "answer": {
+            "scope": 2,
+            "category": null
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-012",
+          "answer": {
+            "scope": 2,
+            "category": null
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-013",
+          "answer": {
+            "scope": 3,
+            "category": 1
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-014",
+          "answer": {
+            "scope": 3,
+            "category": 1
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-015",
+          "answer": {
+            "scope": 3,
+            "category": 1
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-016",
+          "answer": {
+            "scope": 3,
+            "category": 1
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-017",
+          "answer": {
+            "scope": 3,
+            "category": 1
+          },
+          "error": null,
+          "pass": false,
+          "scope_ok": true,
+          "category_ok": false
+        },
+        {
+          "id": "cls-018",
+          "answer": {
+            "scope": 3,
+            "category": 2
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-019",
+          "answer": {
+            "scope": 3,
+            "category": 3
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-020",
+          "answer": {
+            "scope": 3,
+            "category": 3
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-021",
+          "answer": {
+            "scope": 3,
+            "category": 4
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-022",
+          "answer": {
+            "scope": 3,
+            "category": 4
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-023",
+          "answer": {
+            "scope": 3,
+            "category": 5
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-024",
+          "answer": {
+            "scope": 3,
+            "category": 5
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-025",
+          "answer": {
+            "scope": 3,
+            "category": 6
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-026",
+          "answer": {
+            "scope": 3,
+            "category": 6
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-027",
+          "answer": {
+            "scope": 3,
+            "category": 6
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-028",
+          "answer": {
+            "scope": 3,
+            "category": 1
+          },
+          "error": null,
+          "pass": false,
+          "scope_ok": true,
+          "category_ok": false
+        },
+        {
+          "id": "cls-029",
+          "answer": {
+            "scope": 3,
+            "category": 1
+          },
+          "error": null,
+          "pass": false,
+          "scope_ok": true,
+          "category_ok": false
+        },
+        {
+          "id": "cls-030",
+          "answer": {
+            "scope": 3,
+            "category": 8
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-031",
+          "answer": {
+            "scope": 3,
+            "category": 1
+          },
+          "error": null,
+          "pass": false,
+          "scope_ok": true,
+          "category_ok": false
+        },
+        {
+          "id": "cls-032",
+          "answer": {
+            "scope": 3,
+            "category": 1
+          },
+          "error": null,
+          "pass": false,
+          "scope_ok": true,
+          "category_ok": false
+        },
+        {
+          "id": "cls-033",
+          "answer": {
+            "scope": 2,
+            "category": null
+          },
+          "error": null,
+          "pass": false,
+          "scope_ok": false,
+          "category_ok": false
+        },
+        {
+          "id": "cls-034",
+          "answer": {
+            "scope": 3,
+            "category": 12
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-035",
+          "answer": {
+            "scope": 3,
+            "category": 13
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-036",
+          "answer": {
+            "scope": 3,
+            "category": 14
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-037",
+          "answer": {
+            "scope": 3,
+            "category": 15
+          },
+          "error": null,
+          "pass": true,
+          "scope_ok": true,
+          "category_ok": true
+        },
+        {
+          "id": "cls-038",
+          "answer": {
+            "scope": 2,
+            "category": null
+          },
+          "error": null,
+          "pass": false,
+          "scope_ok": false,
+          "category_ok": false
+        },
+        {
+          "id": "cls-039",
+          "answer": {
+            "scope": 1,
+            "category": null
+          },
+          "error": null,
+          "pass": false,
+          "scope_ok": false,
+          "category_ok": false
+        },
+        {
+          "id": "cls-040",
+          "answer": {
+            "scope": 3,
+            "category": 4
+          },
+          "error": null,
+          "pass": false,
+          "scope_ok": false,
+          "category_ok": false
+        }
+      ]
+    },
+    "calculate": {
+      "description": "kgCO2e from activity data, with unit conversion",
+      "summary": {
+        "cases": 20,
+        "within_1pct": 0.55,
+        "median_abs_pct_error": 0.0,
+        "unparseable": 0
+      },
+      "cases": [
+        {
+          "id": "calc-001",
+          "answer": {
+            "kgco2e": 228.75
+          },
+          "error": null,
+          "pass": false,
+          "ape": 0.999
+        },
+        {
+          "id": "calc-002",
+          "answer": {
+            "kgco2e": 0.7038
+          },
+          "error": null,
+          "pass": false,
+          "ape": 1.0
+        },
+        {
+          "id": "calc-003",
+          "answer": {
+            "kgco2e": 3367.2
+          },
+          "error": null,
+          "pass": false,
+          "ape": 0.9659
+        },
+        {
+          "id": "calc-004",
+          "answer": {
+            "kgco2e": 105419.99999999999
+          },
+          "error": null,
+          "pass": true,
+          "ape": 0.0
+        },
+        {
+          "id": "calc-005",
+          "answer": {
+            "kgco2e": 31.374999999999996
+          },
+          "error": null,
+          "pass": false,
+          "ape": 0.999
+        },
+        {
+          "id": "calc-006",
+          "answer": {
+            "kgco2e": 6720.0
+          },
+          "error": null,
+          "pass": false,
+          "ape": 0.78
+        },
+        {
+          "id": "calc-007",
+          "answer": {
+            "kgco2e": 29232.0
+          },
+          "error": null,
+          "pass": true,
+          "ape": 0.0
+        },
+        {
+          "id": "calc-008",
+          "answer": {
+            "kgco2e": 26821.0
+          },
+          "error": null,
+          "pass": true,
+          "ape": 0.0
+        },
+        {
+          "id": "calc-009",
+          "answer": {
+            "kgco2e": 975.84
+          },
+          "error": null,
+          "pass": true,
+          "ape": 0.0
+        },
+        {
+          "id": "calc-010",
+          "answer": {
+            "kgco2e": 202.23
+          },
+          "error": null,
+          "pass": false,
+          "ape": 0.3786
+        },
+        {
+          "id": "calc-011",
+          "answer": {
+            "kgco2e": 2520.0
+          },
+          "error": null,
+          "pass": true,
+          "ape": 0.0
+        },
+        {
+          "id": "calc-012",
+          "answer": {
+            "kgco2e": 1310.4
+          },
+          "error": null,
+          "pass": true,
+          "ape": 0.0
+        },
+        {
+          "id": "calc-013",
+          "answer": {
+            "kgco2e": 3255.0
+          },
+          "error": null,
+          "pass": true,
+          "ape": 0.0
+        },
+        {
+          "id": "calc-014",
+          "answer": {
+            "kgco2e": 478.40000000000003
+          },
+          "error": null,
+          "pass": true,
+          "ape": 0.0
+        },
+        {
+          "id": "calc-015",
+          "answer": {
+            "kgco2e": 17325000.0
+          },
+          "error": null,
+          "pass": false,
+          "ape": 999.0
+        },
+        {
+          "id": "calc-016",
+          "answer": {
+            "kgco2e": 9270.0
+          },
+          "error": null,
+          "pass": true,
+          "ape": 0.0
+        },
+        {
+          "id": "calc-017",
+          "answer": {
+            "kgco2e": 132.45
+          },
+          "error": null,
+          "pass": false,
+          "ape": 0.999
+        },
+        {
+          "id": "calc-018",
+          "answer": {
+            "kgco2e": 14007.0
+          },
+          "error": null,
+          "pass": true,
+          "ape": 0.0
+        },
+        {
+          "id": "calc-019",
+          "answer": {
+            "kgco2e": 181125.0
+          },
+          "error": null,
+          "pass": true,
+          "ape": 0.0
+        },
+        {
+          "id": "calc-020",
+          "answer": {
+            "kgco2e": 2045.85
+          },
+          "error": null,
+          "pass": false,
+          "ape": 0.7064
+        }
+      ]
+    },
+    "extract": {
+      "description": "Structured fields from utility and fuel invoices",
+      "summary": {
+        "cases": 12,
+        "all_fields_correct": 0.167,
+        "field_accuracy": {
+          "fuel": 0.75,
+          "quantity": 0.833,
+          "unit": 0.833,
+          "period_start": 0.333,
+          "period_end": 0.333
+        }
+      },
+      "cases": [
+        {
+          "id": "ext-001",
+          "answer": {
+            "fuel": "electricity",
+            "quantity": 48210.0,
+            "unit": "kWh",
+            "period_start": "2026-03-01",
+            "period_end": "2026-03-31"
+          },
+          "error": null,
+          "pass": true,
+          "fields": {
+            "fuel": true,
+            "quantity": true,
+            "unit": true,
+            "period_start": true,
+            "period_end": true
+          }
+        },
+        {
+          "id": "ext-002",
+          "answer": {
+            "fuel": "natural_gas",
+            "quantity": 1402.6,
+            "unit": "MWh"
+          },
+          "error": null,
+          "pass": false,
+          "fields": {
+            "fuel": true,
+            "quantity": true,
+            "unit": true,
+            "period_start": false,
+            "period_end": false
+          }
+        },
+        {
+          "id": "ext-003",
+          "answer": {
+            "fuel": "natural_gas",
+            "quantity": 9500.0,
+            "unit": "litre",
+            "period_start": "2026-02-14",
+            "period_end": "2026-02-14"
+          },
+          "error": null,
+          "pass": false,
+          "fields": {
+            "fuel": false,
+            "quantity": true,
+            "unit": true,
+            "period_start": true,
+            "period_end": true
+          }
+        },
+        {
+          "id": "ext-004",
+          "answer": {
+            "fuel": "district_heat",
+            "quantity": 312.0,
+            "unit": "MWh"
+          },
+          "error": null,
+          "pass": false,
+          "fields": {
+            "fuel": true,
+            "quantity": true,
+            "unit": true,
+            "period_start": false,
+            "period_end": false
+          }
+        },
+        {
+          "id": "ext-005",
+          "answer": {
+            "fuel": "electricity"
+          },
+          "error": null,
+          "pass": false,
+          "fields": {
+            "fuel": true,
+            "quantity": false,
+            "unit": false,
+            "period_start": false,
+            "period_end": false
+          }
+        },
+        {
+          "id": "ext-006",
+          "answer": {
+            "fuel": "natural_gas",
+            "quantity": 51927.0,
+            "unit": "kWh"
+          },
+          "error": null,
+          "pass": false,
+          "fields": {
+            "fuel": true,
+            "quantity": true,
+            "unit": true,
+            "period_start": false,
+            "period_end": false
+          }
+        },
+        {
+          "id": "ext-007",
+          "answer": {
+            "fuel": "diesel",
+            "quantity": 11842.3,
+            "unit": "litre"
+          },
+          "error": null,
+          "pass": false,
+          "fields": {
+            "fuel": true,
+            "quantity": true,
+            "unit": true,
+            "period_start": false,
+            "period_end": false
+          }
+        },
+        {
+          "id": "ext-008",
+          "answer": {
+            "fuel": "lpg"
+          },
+          "error": null,
+          "pass": false,
+          "fields": {
+            "fuel": true,
+            "quantity": false,
+            "unit": false,
+            "period_start": false,
+            "period_end": false
+          }
+        },
+        {
+          "id": "ext-009",
+          "answer": {
+            "fuel": "electricity",
+            "quantity": 0.62,
+            "unit": "GWh"
+          },
+          "error": null,
+          "pass": false,
+          "fields": {
+            "fuel": true,
+            "quantity": true,
+            "unit": true,
+            "period_start": false,
+            "period_end": false
+          }
+        },
+        {
+          "id": "ext-010",
+          "answer": {
+            "fuel": "natural_gas",
+            "quantity": 2730.0,
+            "unit": "therm",
+            "period_start": "2026-11-01",
+            "period_end": "2026-11-30"
+          },
+          "error": null,
+          "pass": true,
+          "fields": {
+            "fuel": true,
+            "quantity": true,
+            "unit": true,
+            "period_start": true,
+            "period_end": true
+          }
+        },
+        {
+          "id": "ext-011",
+          "answer": {
+            "quantity": 22400.0,
+            "unit": "kWh",
+            "period_start": "2026-05-01",
+            "period_end": "2026-05-31"
+          },
+          "error": null,
+          "pass": false,
+          "fields": {
+            "fuel": false,
+            "quantity": true,
+            "unit": true,
+            "period_start": true,
+            "period_end": true
+          }
+        },
+        {
+          "id": "ext-012",
+          "answer": {
+            "fuel": "diesel",
+            "quantity": 4000.0,
+            "unit": "litre"
+          },
+          "error": null,
+          "pass": false,
+          "fields": {
+            "fuel": false,
+            "quantity": true,
+            "unit": true,
+            "period_start": false,
+            "period_end": false
+          }
+        }
+      ]
+    },
+    "anomaly": {
+      "description": "Spikes, zero reads and drops in monthly meter data",
+      "summary": {
+        "cases": 12,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.667,
+        "exact_match": 0.25,
+        "false_alarms_on_clean_meters": 0
+      },
+      "cases": [
+        {
+          "id": "anm-001",
+          "answer": {
+            "anomalies": [
+              "2024-08",
+              "2025-08"
+            ]
+          },
+          "error": null,
+          "pass": false,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "clean_meter": false
+        },
+        {
+          "id": "anm-002",
+          "answer": {
+            "anomalies": [
+              "2024-03",
+              "2025-03"
+            ]
+          },
+          "error": null,
+          "pass": false,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "clean_meter": false
+        },
+        {
+          "id": "anm-003",
+          "answer": {
+            "anomalies": []
+          },
+          "error": null,
+          "pass": true,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "clean_meter": true
+        },
+        {
+          "id": "anm-004",
+          "answer": {
+            "anomalies": [
+              "2024-04",
+              "2024-08",
+              "2025-04",
+              "2025-08"
+            ]
+          },
+          "error": null,
+          "pass": false,
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "clean_meter": false
+        },
+        {
+          "id": "anm-005",
+          "answer": {
+            "anomalies": [
+              "2024-12",
+              "2025-12"
+            ]
+          },
+          "error": null,
+          "pass": false,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "clean_meter": false
+        },
+        {
+          "id": "anm-006",
+          "answer": {
+            "anomalies": []
+          },
+          "error": null,
+          "pass": true,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "clean_meter": true
+        },
+        {
+          "id": "anm-007",
+          "answer": {
+            "anomalies": [
+              "2024-10",
+              "2025-10"
+            ]
+          },
+          "error": null,
+          "pass": false,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "clean_meter": false
+        },
+        {
+          "id": "anm-008",
+          "answer": {
+            "anomalies": [
+              "2024-06",
+              "2024-07",
+              "2025-06",
+              "2025-07"
+            ]
+          },
+          "error": null,
+          "pass": false,
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "clean_meter": false
+        },
+        {
+          "id": "anm-009",
+          "answer": {
+            "anomalies": [
+              "2024-05",
+              "2025-05"
+            ]
+          },
+          "error": null,
+          "pass": false,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "clean_meter": false
+        },
+        {
+          "id": "anm-010",
+          "answer": {
+            "anomalies": []
+          },
+          "error": null,
+          "pass": true,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "clean_meter": true
+        },
+        {
+          "id": "anm-011",
+          "answer": {
+            "anomalies": [
+              "2024-03",
+              "2024-06",
+              "2025-03",
+              "2025-06"
+            ]
+          },
+          "error": null,
+          "pass": false,
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "clean_meter": false
+        },
+        {
+          "id": "anm-012",
+          "answer": {
+            "anomalies": [
+              "2024-10",
+              "2025-10"
+            ]
+          },
+          "error": null,
+          "pass": false,
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "clean_meter": false
+        }
+      ]
+    }
+  }
+}

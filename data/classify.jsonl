@@ -1,0 +1,40 @@
+{"id": "cls-001", "text": "Natural gas burned in the boilers at our own manufacturing plant", "scope": 1, "category": null, "note": "Stationary combustion in owned equipment"}
+{"id": "cls-002", "text": "Diesel used by company-owned forklifts in our warehouse", "scope": 1, "category": null, "note": "Mobile combustion, owned vehicles"}
+{"id": "cls-003", "text": "Petrol for the company's own fleet of service vans", "scope": 1, "category": null, "note": "Mobile combustion, owned vehicles"}
+{"id": "cls-004", "text": "R410A refrigerant topped up after a leak from air conditioning units we own", "scope": 1, "category": null, "note": "Fugitive emissions"}
+{"id": "cls-005", "text": "CO2 released by calcination in our own cement kiln", "scope": 1, "category": null, "note": "Process emissions"}
+{"id": "cls-006", "text": "Diesel burned in the backup generator at our data centre, which we own and operate", "scope": 1, "category": null, "note": "Stationary combustion"}
+{"id": "cls-007", "text": "LPG used in the canteen kitchen at our head office, which we operate", "scope": 1, "category": null, "note": "Stationary combustion"}
+{"id": "cls-008", "text": "Grid electricity purchased for our factory", "scope": 2, "category": null, "note": "Purchased electricity"}
+{"id": "cls-009", "text": "Steam bought from a neighbouring combined heat and power plant for our process line", "scope": 2, "category": null, "note": "Purchased steam"}
+{"id": "cls-010", "text": "District heating purchased for our offices", "scope": 2, "category": null, "note": "Purchased heat"}
+{"id": "cls-011", "text": "Chilled water bought from a district cooling network for our offices", "scope": 2, "category": null, "note": "Purchased cooling"}
+{"id": "cls-012", "text": "Grid electricity used to charge our own electric vans at our depots", "scope": 2, "category": null, "note": "Purchased electricity"}
+{"id": "cls-013", "text": "Steel coil bought from a supplier as raw material for our products", "scope": 3, "category": 1, "note": "Purchased goods"}
+{"id": "cls-014", "text": "Office paper and stationery we purchase", "scope": 3, "category": 1, "note": "Purchased goods"}
+{"id": "cls-015", "text": "Cloud hosting services bought from a hyperscaler", "scope": 3, "category": 1, "note": "Purchased services"}
+{"id": "cls-016", "text": "Legal and consultancy services we pay for", "scope": 3, "category": 1, "note": "Purchased services"}
+{"id": "cls-017", "text": "A new CNC machining centre bought for the plant", "scope": 3, "category": 2, "note": "Capital goods"}
+{"id": "cls-018", "text": "Construction of a new warehouse building we will own", "scope": 3, "category": 2, "note": "Capital goods"}
+{"id": "cls-019", "text": "Well-to-tank emissions from extracting and refining the diesel our fleet burns", "scope": 3, "category": 3, "note": "Fuel and energy related"}
+{"id": "cls-020", "text": "Transmission and distribution losses on the grid electricity we buy", "scope": 3, "category": 3, "note": "Fuel and energy related"}
+{"id": "cls-021", "text": "Road haulage from our supplier to our plant, paid for by us", "scope": 3, "category": 4, "note": "Upstream transport"}
+{"id": "cls-022", "text": "Third-party warehousing of our raw materials, which we pay for", "scope": 3, "category": 4, "note": "Upstream transport and distribution"}
+{"id": "cls-023", "text": "Operational waste from our factory sent to landfill", "scope": 3, "category": 5, "note": "Waste generated in operations"}
+{"id": "cls-024", "text": "Treatment of wastewater from our site by the local water company", "scope": 3, "category": 5, "note": "Waste generated in operations"}
+{"id": "cls-025", "text": "Employee flights to visit customers", "scope": 3, "category": 6, "note": "Business travel"}
+{"id": "cls-026", "text": "Hotel nights booked for staff attending a conference", "scope": 3, "category": 6, "note": "Business travel"}
+{"id": "cls-027", "text": "Hire cars used by staff on business trips", "scope": 3, "category": 6, "note": "Business travel"}
+{"id": "cls-028", "text": "Employees driving their own cars from home to the office", "scope": 3, "category": 7, "note": "Employee commuting"}
+{"id": "cls-029", "text": "Energy used by employees working from home", "scope": 3, "category": 7, "note": "Employee commuting (homeworking)"}
+{"id": "cls-030", "text": "Energy use in a warehouse we lease that is outside our Scope 1 and 2 boundary", "scope": 3, "category": 8, "note": "Upstream leased assets"}
+{"id": "cls-031", "text": "Delivery of our products to customers by a carrier the customer pays for", "scope": 3, "category": 9, "note": "Downstream transport"}
+{"id": "cls-032", "text": "Further machining of the castings we sell, done by our customers", "scope": 3, "category": 10, "note": "Processing of sold products"}
+{"id": "cls-033", "text": "Electricity consumed by the pumps we sell over their operating lifetime", "scope": 3, "category": 11, "note": "Use of sold products"}
+{"id": "cls-034", "text": "Disposal of our products by customers at end of life", "scope": 3, "category": 12, "note": "End-of-life treatment"}
+{"id": "cls-035", "text": "Energy used by tenants in an office building we own and lease out", "scope": 3, "category": 13, "note": "Downstream leased assets"}
+{"id": "cls-036", "text": "Emissions from stores run by our franchisees", "scope": 3, "category": 14, "note": "Franchises"}
+{"id": "cls-037", "text": "Our share of emissions from a minority equity stake in a supplier", "scope": 3, "category": 15, "note": "Investments"}
+{"id": "cls-038", "text": "Fuel burned in the gas turbines at a power plant we own, for electricity we use on site", "scope": 1, "category": null, "note": "Own generation is Scope 1, not Scope 2"}
+{"id": "cls-039", "text": "Natural gas burned by our landlord's boilers to heat the floor we rent, under the landlord's control", "scope": 3, "category": 8, "note": "Upstream leased assets"}
+{"id": "cls-040", "text": "Freight from our warehouse to retail stores, in trucks we own", "scope": 1, "category": null, "note": "Owned vehicles are Scope 1"}

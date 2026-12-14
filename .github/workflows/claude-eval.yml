@@ -1,0 +1,31 @@
+name: Run evals against Claude
+
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: Claude model id
+        default: claude-sonnet-5-5
+      suite:
+        description: all, or a comma-separated list
+        default: all
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[anthropic]"
+      - name: Run
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: >
+          emissions-evals run --model "${{ inputs.model }}" --suite "${{ inputs.suite }}"
+          --out "reports/${{ inputs.model }}.json" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: report-${{ inputs.model }}
+          path: reports/${{ inputs.model }}.json

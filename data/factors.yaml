@@ -1,0 +1,33 @@
+# Illustrative factors for evaluation only. They are close to published UK
+# conversion factors but are rounded and fixed here so that every model is
+# scored against the same table. Do not use them for reporting.
+version: eval-2026.1
+gwp_basis: IPCC AR4 (100-year)
+
+factors:
+  natural_gas:      {value: 0.183, unit: kgCO2e/kWh}
+  electricity_grid: {value: 0.207, unit: kgCO2e/kWh}
+  diesel:           {value: 2.51,  unit: kgCO2e/litre}
+  petrol:           {value: 2.10,  unit: kgCO2e/litre}
+  lpg:              {value: 1.56,  unit: kgCO2e/litre}
+  hgv_freight:      {value: 0.107, unit: kgCO2e/tonne.km}
+  rail_freight:     {value: 0.028, unit: kgCO2e/tonne.km}
+  flight_shorthaul: {value: 0.130, unit: kgCO2e/passenger.km}
+  flight_longhaul:  {value: 0.150, unit: kgCO2e/passenger.km}
+  hotel_night_uk:   {value: 10.4,  unit: kgCO2e/room.night}
+  waste_landfill:   {value: 450.0, unit: kgCO2e/tonne}
+  waste_recycled:   {value: 21.0,  unit: kgCO2e/tonne}
+
+gwp:
+  R410A: 2088
+  R134a: 1430
+  R404A: 3922
+
+conversions:
+  kWh_per_MWh: 1000
+  kWh_per_GWh: 1000000
+  kWh_per_therm: 29.3071
+  litres_per_m3: 1000
+  litres_per_uk_gallon: 4.54609
+  km_per_mile: 1.609344
+  tonnes_per_kg: 0.001

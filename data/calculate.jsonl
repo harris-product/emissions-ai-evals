@@ -1,0 +1,20 @@
+{"id": "calc-001", "text": "Our boilers used 1,250 MWh of natural gas last year.", "lines": [{"factor": "natural_gas", "quantity": 1250, "unit": "MWh"}], "kgco2e": 228750.0}
+{"id": "calc-002", "text": "The plant bought 3.4 GWh of grid electricity.", "lines": [{"factor": "electricity_grid", "quantity": 3.4, "unit": "GWh"}], "kgco2e": 703800.0}
+{"id": "calc-003", "text": "The site used 18,400 therms of natural gas.", "lines": [{"factor": "natural_gas", "quantity": 18400, "unit": "therm"}], "kgco2e": 98682.87}
+{"id": "calc-004", "text": "The fleet burned 42,000 litres of diesel.", "lines": [{"factor": "diesel", "quantity": 42000, "unit": "litre"}], "kgco2e": 105420.0}
+{"id": "calc-005", "text": "Bulk diesel deliveries to the generator tank totalled 12.5 m3.", "lines": [{"factor": "diesel", "quantity": 12.5, "unit": "m3"}], "kgco2e": 31375.0}
+{"id": "calc-006", "text": "Our vans used 3,200 UK gallons of petrol.", "lines": [{"factor": "petrol", "quantity": 3200, "unit": "uk_gallon"}], "kgco2e": 30549.72}
+{"id": "calc-007", "text": "We topped up 14 kg of R410A after leaks.", "lines": [{"refrigerant": "R410A", "quantity": 14, "unit": "kg"}], "kgco2e": 29232.0}
+{"id": "calc-008", "text": "Service records show 2.3 kg of R134a and 6 kg of R404A were recharged.", "lines": [{"refrigerant": "R134a", "quantity": 2.3, "unit": "kg"}, {"refrigerant": "R404A", "quantity": 6, "unit": "kg"}], "kgco2e": 26821.0}
+{"id": "calc-009", "text": "We shipped 24 tonnes of steel 380 km by HGV.", "lines": [{"factor": "hgv_freight", "quantity": 24, "unit": "tonne", "distance": 380}], "kgco2e": 975.84}
+{"id": "calc-010", "text": "Parts weighing 9 tonnes travelled 210 miles by HGV.", "lines": [{"factor": "hgv_freight", "quantity": 9, "unit": "tonne", "distance": 210, "distance_unit": "mile"}], "kgco2e": 325.46}
+{"id": "calc-011", "text": "We moved 600 tonnes of aggregate 150 km by rail.", "lines": [{"factor": "rail_freight", "quantity": 600, "unit": "tonne", "distance": 150}], "kgco2e": 2520.0}
+{"id": "calc-012", "text": "Four staff flew London to Madrid and back, 1,260 km each way, short haul.", "lines": [{"factor": "flight_shorthaul", "quantity": 4, "unit": "passenger", "distance": 2520}], "kgco2e": 1310.4}
+{"id": "calc-013", "text": "Two engineers flew a 10,850 km long-haul trip one way.", "lines": [{"factor": "flight_longhaul", "quantity": 2, "unit": "passenger", "distance": 10850}], "kgco2e": 3255.0}
+{"id": "calc-014", "text": "The project team booked 46 hotel nights in the UK.", "lines": [{"factor": "hotel_night_uk", "quantity": 46, "unit": "room.night"}], "kgco2e": 478.4}
+{"id": "calc-015", "text": "The site sent 38,500 kg of mixed waste to landfill.", "lines": [{"factor": "waste_landfill", "quantity": 38500, "unit": "kg"}], "kgco2e": 17325.0}
+{"id": "calc-016", "text": "We recycled 120 tonnes and landfilled 15 tonnes of waste.", "lines": [{"factor": "waste_recycled", "quantity": 120, "unit": "tonne"}, {"factor": "waste_landfill", "quantity": 15, "unit": "tonne"}], "kgco2e": 9270.0}
+{"id": "calc-017", "text": "The office used 410 MWh of grid electricity and 260 MWh of natural gas.", "lines": [{"factor": "electricity_grid", "quantity": 410, "unit": "MWh"}, {"factor": "natural_gas", "quantity": 260, "unit": "MWh"}], "kgco2e": 132450.0}
+{"id": "calc-018", "text": "Forklifts used 5,600 litres of LPG and the yard tractor 2,100 litres of diesel.", "lines": [{"factor": "lpg", "quantity": 5600, "unit": "litre"}, {"factor": "diesel", "quantity": 2100, "unit": "litre"}], "kgco2e": 14007.0}
+{"id": "calc-019", "text": "Meter readings show 875,000 kWh of grid electricity.", "lines": [{"factor": "electricity_grid", "quantity": 875000, "unit": "kWh"}], "kgco2e": 181125.0}
+{"id": "calc-020", "text": "The kitchen used 950 therms of natural gas and 1,200 litres of LPG.", "lines": [{"factor": "natural_gas", "quantity": 950, "unit": "therm"}, {"factor": "lpg", "quantity": 1200, "unit": "litre"}], "kgco2e": 6967.04}
